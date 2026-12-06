@@ -57,7 +57,7 @@ function loadData() {
     const map = L.map('map');
     const bounds = L.latLngBounds([CAMERAS[0].coord, CAMERAS[1].coord]);
 
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
 
